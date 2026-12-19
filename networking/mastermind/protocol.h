@@ -1,0 +1,26 @@
+#ifndef PROTOCOL_H
+#define PROTOCOL_H
+
+#define DISCOVERY_PORT 45678
+#define DISCOVERY_INTERVAL_SECONDS 2
+
+#define DISCOVERY_MAGIC "MMST"
+#define DISCOVERY_MAGIC_LENGTH 4
+
+#define MAX_PLAYER_NAME 32
+#define GAME_PORT 45679
+
+typedef enum{
+    MSG_HELLO=1,
+    MSG_READY,
+    MSG_GUESS,
+    MSG_FEEDBACK,
+    MSG_WIN,
+    MSG_LOSE,
+    MSG_QUIT,
+    MSG_ACK,
+    MSG_REJECT,
+    MSG_DISCONNECT
+}MessageType;
+
+#endif
